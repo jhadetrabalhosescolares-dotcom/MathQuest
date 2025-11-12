@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MathQuest</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: 'Segoe UI', sans-serif;
+                scroll-behavior: smooth;
+                background-color: #000;
+                color: #fff;
+            }
+
+            header {
+                position: fixed;
+                top: 0;
+                width: 100%;
+                background: linear-gradient(to right, #4b0082, #000080);
+                padding: 10px 0 20px;
+                z-index: 1000;
+                text-align: center;
+            }
+
+            .titulo-site {
+                font-size: 28px;
+                color: white;
+                font-weight:bolder;
+                margin-bottom: 10px;
+            }
+
+            nav {
+                display: flex;
+                justify-content: center;
+                gap: 30px;
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 18px;
+            }
+
+            .inicio-topo {
+                padding-top: 140px;
+                text-align: center;
+                background-color:#000;
+            }
+
+            .inicio-topo img {
+                width:100%;
+                max-width: 1000px;
+                border-bottom: 4px solid #4b0082;
+            }
+
+            h1 {
+                font-size: 36px;
+                color:#7207bf;
+                margin-top: 20px;
+            }
+
+            p {
+                font-size: 20px;
+                color:#ccc;
+                margin: 10px 0 20px;
+            }
+
+            .botão-jogar {
+                display:inline-block;
+                padding: 12px 24px;
+                background-color: #4b0082;
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                border-radius: 8px;
+                transition: background-color 0.3s;
+            }
+
+            .botão-jogar:hover {
+                background-color: #6a0dad;
+            }
+
+            section {
+                padding: 100px 20px;
+                max-width: 1000px;
+                margin: auto;
+            }
+
+            h2 {
+                color:#7207bf;
+                font-size: 32px;
+                margin-bottom: 20px;
+            }
+
+            .tutorial-video {
+                text-align: center;
+                width: 80%;
+                height: 450px;
+                border: none;
+                box-shadow: 0 0 60px #7e09d1;
+                position: center;
+            }
+
+            iframe {
+                width: 1000px;
+                max-width: 800px;
+                height: 450px;
+                border: none;
+            }
+
+            .galeria-gifs {
+                display:flex;
+                padding: 10px 0;
+                gap: 15px;
+                overflow-x: auto;
+            }
+
+            .galeria-gifs img {
+                width: 300px;
+                border: 2px solid #4b0082;
+                
+            }
+
+            .cena-design {
+                display: flex;
+                padding: 10px 0;
+                gap: 15px;
+                overflow-x: auto;
+            }
+
+            .cena-design img {
+                width: 300px;
+                border: 2px solid #4b0082;
+            }
+
+            .botao-download {
+               display:inline-block;
+                padding: 12px 24px;
+                background-color: #4b0082;
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                border-radius: 8px;
+                transition: background-color 0.3s;
+
+            }
+
+            .creditos {
+                background-color: #1a1a1a;
+                color: #fff;
+                padding: 40px 20px;
+                text-align: center;
+                font-size: 18px;
+            }
+
+            footer {
+                color: white;
+                background-color: #000080;
+                padding: 20px;
+                text-align: center;
+            }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <div><font size="6px"><b>MathQuest: O Reino dos Números</b></font></div>
+             <br>
+            <nav>
+                <a href="#historia">História</a>
+                <a href="#trailer">Trailer</a>
+                <a href="#sprites">Sprites</a>
+                <a href="#storyboard">Storyboard</a>
+                <a href="#equipe">Equipe</a>
+                <a href="#download">Download</a>
+            </nav>
+        </header>
+
+        <div class="inicio-topo" id="historia">
+            <h2>História</h2>
+            <p>Em um reino onde os números controlam o equilibrio do mundo. Criaturas matemáticas</p>
+            <p>começaram a se rebelar. Você é o herói escolhido para restaura a harmonia resolvendo</p>
+            <p>desafios e derrotando inimigos com o poder da lógica e das contas.</p>
+            <br>
+            <img src="inicio_do_jogo.jpeg" alt="Imagem do Jogo">
+            <h1> Prepare-se para uma aventura divertida de matemática!</h1>
+            <p>Resolva desafios, enfrente monstros e domine MathQuest.</p>
+            <a href="" class="botão-jogar">Jogar Agora</a>
+        </div>
+
+        <section id="trailer">
+            <h2>Trailer</h2>
+            <div class="tutorial-video">
+                <iframe src="tutorial.mp4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"  allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="sprites">
+            <h2>Sprites</h2>
+            <p>Imagens animadas dos personagens e elementos visuais usados no jogo.</p>
+            <div class="galeria-gifs">
+                <img src="sprite_mathquest.png" alt="capa">
+                <img src="chefao_2.png" alt="chefao">
+                <img src="bixo1atq1.gif" alt="GiF 11">
+                <img src="bixo2atq1.gif" alt="GiF 21">
+            </div>
+             <p>O jogo é estruturado em três grandes fases, e a conclusão de cada fase é simbolizada pela derrota de um Chefão específico. As imagens acima mostra o Chefão 1 e o 2.</p>
+             <p>O jogo tem um visual que mistura dois estilos O Pixel Art (Usamos gráficos simples, como nos jogos antigos, para criar o visual em 2D) e Tema Medieval (O ambiente é de fantasia, com castelos e monstros).</p>
+        </section>
+
+        <section id="storyboard">
+            <h2>Storyboard</h2>
+            <p>Imagem do cenário e elementos visuais usados no jogo.</p>
+            <div class="cena-design">
+                <img src="chefao_1.png" alt="chefao1">
+                <img src="Chefao_2_2.png" alt="chefao22">
+            </div>
+                <p>O jogo acontece em cima da torre de um castelo, o castelo do reino dos números. Este cenário, criado em pixel art, transmite um tema medieval e desafiador ao jogador.</p>
+                <br>
+            <div class="cena-design">
+                <img src="inimigo_1.jpeg" alt="inimigo 1">
+                <img src="inimigo_2.jpeg" alt="inimigo 2">
+                <img src="Inimigo_3.jpeg" alt="inimigo 3">
+            </div>
+            <p>Esses inimigos simples que são os inimigos 1, 2 e 3, foram comprados na internet. Site usado: <a href="https://craftpix.net/categorys/pixel-art-sprites/page/3/" target="_blank">https://craftpix.net/categorys/pixel-art-sprites/page/3/</a> </p>
+
+        </section>
+
+        <section id="equipe">
+            <h2>Equipe</h2>
+            <div>
+                <p>Design geral e ambientação feito por <strong>Felipe, Enzo e Gabriel Santos</strong>.</p>
+                <p>Programação e lógica do jogo feito por <strong>Felipe e Gabriel Santos</strong>.</p>
+                <p> Documentação e ajudou no sites<strong> Yasmin </strong>.</p>
+                <p>Site feito por <strong>Jhade</strong>.</p>
+            </div>
+        </section>
+
+    <center><setion id="download">
+                <h2>Download</h2>
+                <p>Baixe o jogo MathQuest e embarque na jornada dos números!</p>
+                <a href="" class="botao-download">Baixar Agora</a>
+                <br><br><br>
+            </setion> </center>
+
+            <div class="creditos">
+            <p>© 2025 MathQuest: O Reino dos Números — Todos os direitos reservados.</p>
+            </div>
+
+            <footer>
+                <p>Feito em grupo e os integrantes são Felipe Elias de Sousa Santana, Gabriel Santos de Oliveira, Enzo Ribeiro Lemos, Yasmin Sousa Oliveira e Jhade Adrina C. B.</p>
+            </footer>
+
+    </body>
+</html>
